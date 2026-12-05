@@ -1,0 +1,6 @@
+{
+  "name": "Developer Portfolio — Computer Science & Software Engineering",
+  "description": "A modern, responsive personal portfolio website for a Computer Science student and aspiring Software Developer featuring projects, technical skills, education, interactive resume PDF export, and validated contact form.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
