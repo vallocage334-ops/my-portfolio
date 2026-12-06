@@ -1,12 +1,12 @@
-import Navbar from './Navbar';
-import Hero from './Hero';
-import About from './About';
-import Education from './Education';
-import Skills from './Skills';
-import Projects from './Projects';
-import Resume from './Resume';
-import Contact from './Contact';
-import Footer from './Footer';
+import Navbar from '../Navbar';
+import Hero from '../Hero';
+import About from '../About';
+import Education from '../Education';
+import Skills from '../Skills';
+import Projects from '../Projects';
+import Resume from '../Resume';
+import Contact from '../Contact';
+import Footer from '../Footer';
 
 export default function App() {
   return (
