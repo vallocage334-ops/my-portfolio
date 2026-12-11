@@ -1,10 +1,7 @@
+
 /**
  * ============================================================================
  * EDITABLE PORTFOLIO DATA FILE — SYED MAAZ
- * ============================================================================
- * Update the placeholder values below (Academic Year, Email, LinkedIn, and
- * Project Link) whenever you are ready. Every section and the PDF resume
- * generator read directly from this file.
  * ============================================================================
  */
 
@@ -126,9 +123,7 @@ export const portfolioData: PortfolioData = {
     location: 'B.Tech in Artificial Intelligence and Machine Learning (AIML)',
     degree: 'B.Tech in Artificial Intelligence and Machine Learning (AIML)',
     course: 'Computer Science (AIML)',
-    // EDIT: Replace with your current academic year when ready
     currentYear: '[Academic Year — Placeholder]',
-    // EDIT: Replace with your expected graduation year when ready
     graduationYear: '[Graduation Year — Placeholder]',
     coursework: [],
     achievements: [
@@ -182,20 +177,54 @@ export const portfolioData: PortfolioData = {
       technologies: [],
       image: '/src/assets/images/project_ipl_booking_1796555434309.jpg',
       imageAlt: 'IPL Booking Website concept displaying match schedule and ticket booking screen',
-      // EDIT: Add your GitHub repository or live project URL here later
       githubUrl: '',
       liveDemoUrl: '',
       projectLinkPlaceholder: '[Project Link — Placeholder until provided]',
     },
+
+    {
+      id: 'smart-message-security-analyzer',
+      title: 'Smart Message Security Analyzer',
+      category: 'Machine Learning / Cybersecurity',
+      summary:
+        'A machine learning-based application that analyzes text messages and detects potential phishing attempts.',
+      description:
+        'A Python Flask web application that combines rule-based security checks and machine learning to identify suspicious messages, calculate phishing risk levels, and explain detection results.',
+      highlights: [
+        'Detects suspicious phrases, URLs, payment requests, and sensitive information requests.',
+        'Uses TF-IDF and a Linear Support Vector Machine (SVM) model.',
+        'Combines rule-based scoring with machine learning predictions.',
+        'Classifies messages into Low, Medium, and High risk levels.',
+        'Provides explanations for detected security risks.',
+        'Stores analysis history using SQLite.',
+        'Includes a dashboard with statistics, charts, and CSV export.',
+      ],
+      technologies: [
+        'Python',
+        'Flask',
+        'Machine Learning',
+        'Scikit-learn',
+        'TF-IDF',
+        'SQLite',
+        'Pandas',
+        'HTML',
+        'CSS',
+        'JavaScript',
+      ],
+      image: '',
+      imageAlt: 'Smart Message Security Analyzer project',
+      githubUrl:
+        'https://github.com/vallocage334-ops/my-portfolio/tree/main/projects/Smart_Message_Security_Analyzer',
+      liveDemoUrl: '',
+      projectLinkPlaceholder: 'Live demo coming soon',
+    },
   ],
 
   contact: {
-    // EDIT: Replace with your email address when ready
     email: '[Email — Placeholder until provided]',
     isEmailPlaceholder: true,
     githubHandle: 'github.com/vallocage334-ops',
     githubUrl: 'https://github.com/vallocage334-ops',
-    // EDIT: Replace with your LinkedIn profile URL when ready
     linkedinHandle: '[LinkedIn — Placeholder until provided]',
     linkedinUrl: '',
   },
