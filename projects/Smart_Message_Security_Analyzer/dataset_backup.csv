@@ -1,0 +1,32 @@
+
+message,label
+"Congratulations! You won a free prize. Click here to claim your reward.",phishing
+"Your bank account is suspended. Verify your password immediately.",phishing
+"Send your OTP now to receive your cashback reward.",phishing
+"Urgent! Your account will be blocked. Click this link to verify.",phishing
+"You have won a lottery. Pay a processing fee to claim your prize.",phishing
+"Your package is waiting. Pay now to release your delivery.",phishing
+"Your credit card has been blocked. Confirm your details immediately.",phishing
+"Congratulations! You have been selected for a free gift.",phishing
+"Update your account password using this suspicious link.",phishing
+"Your payment failed. Click here to enter your bank details.",phishing
+"Your electricity connection will be disconnected. Pay immediately.",phishing
+"Claim your reward now by sharing your verification code.",phishing
+"Your mobile number has won a cash prize. Contact us now.",phishing
+"Verify your account to avoid suspension.",phishing
+"Send money immediately to unlock your reward.",phishing
+"Your bank will never ask you to share your password or OTP.",legitimate
+"Your appointment is confirmed for tomorrow at 10 AM.",legitimate
+"Thank you for shopping with us. Your order has been received.",legitimate
+"Your monthly electricity bill is available in your account.",legitimate
+"Your payment was successful. Thank you for your purchase.",legitimate
+"Your class will begin at 9 AM tomorrow.",legitimate
+"Your package has been delivered successfully.",legitimate
+"Your account statement is ready to view through the official app.",legitimate
+"Your meeting has been rescheduled to Monday.",legitimate
+"Thank you for contacting customer support.",legitimate
+"Your subscription renewal is scheduled for next month.",legitimate
+"Your exam results are now available on the official college portal.",legitimate
+"Your booking has been confirmed. Have a nice day.",legitimate
+"Please attend the project review meeting at 2 PM.",legitimate
+"Your salary has been credited to your bank account.",legitimate
